@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "guestbook_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "GUESTBOOK_API_KEY": "replace-me"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

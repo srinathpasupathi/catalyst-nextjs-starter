@@ -1,0 +1,8 @@
+{
+  "GuestbookEntries": {
+    "request_key": { "type": "Var Char", "mandatory": true, "unique": true },
+    "author_name": { "type": "Var Char", "mandatory": true },
+    "entry_text": { "type": "Text", "mandatory": true },
+    "created_ms": { "type": "BigInt", "mandatory": true }
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.catalystrc
+.build/
+*.log
+.DS_Store
+.env
+.env.*
+REPO.json
+# Has your key in it
+functions/guestbook_api/catalyst-config.json
