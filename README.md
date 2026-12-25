@@ -1,4 +1,4 @@
-# Next.js starter for Catalyst Slate
+# Next.js starter for Catalyst by Zoho Slate
 
 Deploy a Next.js app on [Catalyst by Zoho](https://catalyst.zoho.com/): a small guestbook with a server-rendered page and a route handler on Slate, and its data in Data Store.
 
@@ -151,6 +151,15 @@ curl -X POST $SITE/api/messages -H 'Content-Type: application/json' \
 - Your site is static. Leave out the function and the key.
 - You need users with their own data. Add [Catalyst Authentication](https://docs.catalyst.zoho.com/en/cloud-scale/help/authentication/introduction/) first.
 - You want one deployment instead of two. Run Next.js on [AppSail](https://docs.catalyst.zoho.com/en/serverless/help/appsail/introduction/), where the [SDK is supported](https://docs.catalyst.zoho.com/en/serverless/help/appsail/implement-catalyst-sdk/). You then build and update the server yourself.
+
+## Related examples
+
+- [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart): start here: the smallest REST API with a database
+- [catalyst-django-starter](https://github.com/srinathpasupathi/catalyst-django-starter): deploy a Django app, or move your own
+- [catalyst-express-starter](https://github.com/srinathpasupathi/catalyst-express-starter): deploy an Express app, or move your own
+- [catalyst-flask-starter](https://github.com/srinathpasupathi/catalyst-flask-starter): deploy a Flask app, or move your own
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
 
 ## License
 
