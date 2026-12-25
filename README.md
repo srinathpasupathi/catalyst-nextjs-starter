@@ -152,6 +152,10 @@ curl -X POST $SITE/api/messages -H 'Content-Type: application/json' \
 - You need users with their own data. Add [Catalyst Authentication](https://docs.catalyst.zoho.com/en/cloud-scale/help/authentication/introduction/) first.
 - You want one deployment instead of two. Run Next.js on [AppSail](https://docs.catalyst.zoho.com/en/serverless/help/appsail/introduction/), where the [SDK is supported](https://docs.catalyst.zoho.com/en/serverless/help/appsail/implement-catalyst-sdk/). You then build and update the server yourself.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-crud-quickstart](https://github.com/srinathpasupathi/catalyst-crud-quickstart): start here: the smallest REST API with a database

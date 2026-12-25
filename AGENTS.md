@@ -31,7 +31,7 @@ A Next.js guestbook on Catalyst Slate, with one Advanced I/O function that store
 - A duplicate in a unique column fails with `DUPLICATE_VALUE` and status 409. That insert is the only safe way to claim something once. A conditional UPDATE is not a lock.
 - The SDK sends a write again after a broken connection, so a `DUPLICATE_VALUE` can be about your own row. `addEntry` reads the row back and compares.
 - ZCQL has no bound parameters. Only the checked UUID goes into a query. `=` ignores upper and lower case, so the UUID must be lowercase.
-- Numbers come back as text. A SELECT returns at most 300 rows, without an error. `LIMIT` counts from 1.
+- Numbers come back as text. A SELECT returns at most 300 rows by default, without an error. `LIMIT` counts from 1.
 - The SDK rejects with a plain object, not an `Error`. Log only `code`, `statusCode` and `message`.
 
 ## Don't change
@@ -41,3 +41,7 @@ A Next.js guestbook on Catalyst Slate, with one Advanced I/O function that store
 - The variable names without `NEXT_PUBLIC_`. A test looks for them in the browser files.
 - `dynamic = 'force-dynamic'` on the page. Without it, Next.js could render the page once, at build time.
 - Never commit `functions/guestbook_api/catalyst-config.json`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
